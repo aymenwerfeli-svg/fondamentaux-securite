@@ -1,0 +1,11 @@
+=== DOSSIER PRET POUR PC 2 (POSTE CIBLE SIMULE) ===
+
+1. Avant de copier ce dossier sur PC 2 :
+   Sur PC 1, mettez a jour l'image avec l'IP reelle de PC 1 :
+   python src\attacher_image.py --host <IP_DU_PC1> --port 5555 --sortie PC2_Client\dist\photo_piegee.jpg
+
+2. Sur PC 2 :
+   - Verifiez que Python 3.10+ est installe (python --version).
+   - Assurez-vous que PC 1 et PC 2 sont sur le meme Wi-Fi / partage de connexion.
+   - Demarrez d'abord lancer_pc1_serveur.bat sur PC 1.
+   - Double-cliquez ensuite sur lancer_pc2_client.bat sur PC 2.

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+rapport/_rapport_temp.html
+dist/test_*.jpg

@@ -1,0 +1,91 @@
+[2026-12-10 19:51:35] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 19:51:35] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 19:51:35] Écoute sur 127.0.0.1:58079 — En attente du PC 2...
+[2026-12-10 19:51:36] Connexion établie depuis PC 2 : 127.0.0.1:58080
+[2026-12-10 19:51:36] Commande PING -> Réponse : {"status": "ok", "message": "PONG — Client de démonstration actif."}
+[2026-12-10 19:51:36] Commande INFO -> Réponse : {"status": "ok", "donnees": {"id_demo": "GROUPE-SECU-01", "nom_machine": "yassine", "systeme": "Windows 10", "utilisateur": "aymen", "heure_locale": "2026-12-10 19:51:36", "integrite": "Aucun fichier modifié, aucune donnée supprimée."}}
+[2026-12-10 19:51:36] Commande ALERTE -> Réponse : {"status": "ok", "message": "Alerte affichée en mode console."}
+[2026-12-10 19:51:36] Commande QUITTER -> Réponse : {"status": "ok", "message": "Déconnexion propre effectuée."}
+[2026-12-10 19:53:42] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 19:53:42] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 19:53:42] Écoute sur 127.0.0.1:54006 — En attente du PC 2...
+[2026-12-10 19:53:42] Connexion établie depuis PC 2 : 127.0.0.1:54007
+[2026-12-10 19:53:42] Commande PING -> Réponse : {"status": "ok", "message": "PONG — Client de démonstration actif."}
+[2026-12-10 19:53:42] Commande INFO -> Réponse : {"status": "ok", "donnees": {"id_demo": "GROUPE-SECU-01", "nom_machine": "yassine", "systeme": "Windows 10", "utilisateur": "aymen", "heure_locale": "2026-12-10 19:53:42", "integrite": "Aucun fichier modifié, aucune donnée supprimée."}}
+[2026-12-10 19:53:42] Commande ALERTE -> Réponse : {"status": "ok", "message": "Alerte affichée en mode console."}
+[2026-12-10 19:53:42] Commande QUITTER -> Réponse : {"status": "ok", "message": "Déconnexion propre effectuée."}
+[2026-12-10 20:00:42] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:00:42] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:00:42] Écoute sur 0.0.0.0:5555 — En attente du PC 2...
+[2026-12-10 20:05:30] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:05:30] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:05:30] Écoute sur 127.0.0.1:5555 — En attente du PC 2...
+[2026-12-10 20:06:04] Connexion établie depuis PC 2 : 127.0.0.1:54085
+[2026-12-10 20:07:03] Réponse INFO : {
+  "status": "ok",
+  "donnees": {
+    "id_demo": "GROUPE-SECU-01",
+    "nom_machine": "yassine",
+    "systeme": "Windows 10",
+    "utilisateur": "aymen",
+    "heure_locale": "2026-12-10 20:07:03",
+    "integrite": "Aucun fichier modifié, aucune donnée supprimée."
+  }
+}
+[2026-12-10 20:08:15] Erreur réseau : [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+[2026-12-10 20:09:09] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:09:09] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:09:09] Écoute sur 127.0.0.1:62537 — En attente du PC 2...
+[2026-12-10 20:09:10] Connexion établie depuis PC 2 : 127.0.0.1:62538
+[2026-12-10 20:09:10] Commande PING -> Réponse : {"status": "ok", "message": "PONG — Client de démonstration actif."}
+[2026-12-10 20:09:10] Commande INFO -> Réponse : {"status": "ok", "donnees": {"id_demo": "GROUPE-SECU-01", "nom_machine": "yassine", "systeme": "Windows 10", "utilisateur": "aymen", "heure_locale": "2026-12-10 20:09:10", "integrite": "Aucun fichier modifié, aucune donnée supprimée."}}
+[2026-12-10 20:09:10] Commande ALERTE -> Réponse : {"status": "ok", "message": "Alerte affichée en mode console."}
+[2026-12-10 20:09:10] Commande QUITTER -> Réponse : {"status": "ok", "message": "Déconnexion propre effectuée."}
+[2026-12-10 20:10:33] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:10:33] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:10:33] Écoute sur 127.0.0.1:5555 — En attente du PC 2...
+[2026-12-10 20:11:02] Connexion établie depuis PC 2 : 127.0.0.1:62547
+[2026-12-10 20:11:21] Réponse INFO : {
+  "status": "ok",
+  "donnees": {
+    "id_demo": "GROUPE-SECU-01",
+    "nom_machine": "yassine",
+    "systeme": "Windows 10",
+    "utilisateur": "aymen",
+    "heure_locale": "2026-12-10 20:11:21",
+    "integrite": "Aucun fichier modifié, aucune donnée supprimée."
+  }
+}
+[2026-12-10 20:11:30] Réponse ALERTE : Fenêtre graphique d'alerte affichée et validée sur PC 2.
+[2026-12-10 20:11:47] Réponse ALERTE : Fenêtre graphique d'alerte affichée et validée sur PC 2.
+[2026-12-10 20:12:13] Réponse ALERTE : Fenêtre graphique d'alerte affichée et validée sur PC 2.
+[2026-12-10 20:12:15] Fermeture : Déconnexion propre effectuée.
+[2026-12-10 20:12:15] === Fin de la session de démonstration ===
+[2026-12-10 20:34:44] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:34:44] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:34:44] Écoute sur 0.0.0.0:5555 — En attente du PC 2...
+[2026-12-10 20:40:07] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:40:07] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:40:07] Écoute sur 0.0.0.0:5555 — En attente du PC 2...
+[2026-12-10 20:45:01] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-10 20:45:01] Adresses IP locales détectées : 192.168.1.19, 192.168.56.1
+[2026-12-10 20:45:01] Écoute sur 0.0.0.0:5555 — En attente du PC 2...
+[2026-12-11 14:24:32] === Démarrage du moniteur pédagogique (PC 1) ===
+[2026-12-11 14:24:32] Adresses IP locales détectées : 192.168.1.218, 192.168.56.1
+[2026-12-11 14:24:32] Écoute sur 0.0.0.0:5555 — En attente du PC 2...
+[2026-12-11 14:30:45] Connexion établie depuis PC 2 : 192.168.1.200:12735
+[2026-12-11 14:31:17] Réponse INFO : {
+  "status": "ok",
+  "donnees": {
+    "id_demo": "GROUPE-SECU-01",
+    "nom_machine": "DESKTOP-4668MVH",
+    "systeme": "Windows 10",
+    "utilisateur": "Asus",
+    "heure_locale": "2026-12-11 14:31:16",
+    "integrite": "Aucun fichier modifié, aucune donnée supprimée."
+  }
+}
+[2026-12-11 14:31:29] Réponse ALERTE : Fenêtre graphique d'alerte affichée et validée sur PC 2.
+[2026-12-11 14:31:34] Réponse PING : PONG — Client de démonstration actif.
+[2026-12-11 14:31:40] Fermeture : Déconnexion propre effectuée.
+[2026-12-11 14:31:40] === Fin de la session de démonstration ===
